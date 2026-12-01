@@ -24,7 +24,7 @@ Daily puzzles, play history, and sharing a level with a friend's time via QR cod
 ### [sway-tokyo-night](https://github.com/SimonZanta/sway-tokyo-night)
 My daily Linux desktop as a one-script install for Ubuntu: Tokyo Night themed sway with a floating waybar, per-monitor workspaces, and themed mako, fuzzel, foot and gtklock.
 
-<a href="https://github.com/SimonZanta/sway-tokyo-night"><img src="https://raw.githubusercontent.com/SimonZanta/sway-tokyo-night/main/screenshots/desktop.png" alt="sway-tokyo-night desktop" width="640"></a>
+<a href="https://github.com/SimonZanta/sway-tokyo-night"><img src="https://raw.githubusercontent.com/SimonZanta/sway-tokyo-night/master/screenshots/desktop.png" alt="sway-tokyo-night desktop" width="640"></a>
 
 `sway` · `waybar` · `Wayland` · `CSS` · `Shell`
 
