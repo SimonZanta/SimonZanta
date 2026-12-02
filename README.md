@@ -18,6 +18,8 @@ Android path puzzle: draw one line through every cell and pass the numbers in or
 Levels are generated and checked by a solver, so every puzzle has a solution at the chosen difficulty (Easy, Medium, Hard).
 Daily puzzles, play history, and sharing a level with a friend's time via QR code.
 
+<a href="https://github.com/SimonZanta/DotLine"><img src="https://raw.githubusercontent.com/SimonZanta/DotLine/main/docs/images/banner.png" alt="Dotline" width="640"></a>
+
 `Kotlin` · `Jetpack Compose` · `CameraX` · `ZXing` · CI with lint and unit tests
 
 ### [sway-tokyo-night](https://github.com/SimonZanta/sway-tokyo-night)
