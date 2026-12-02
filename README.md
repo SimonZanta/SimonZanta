@@ -37,6 +37,3 @@ Cuts are rendered with the stencil buffer, so the model geometry is never modifi
 
 - [Ollama-RAG](https://github.com/SimonZanta/Ollama-RAG): local RAG over the Ollama API docs, built from scratch with Python and numpy
 - [prompt-forge](https://github.com/SimonZanta/prompt-forge): minimal editor for structured XML prompts
-- [3D-engine](https://github.com/SimonZanta/3D-engine): 3D engine on OpenGL with LWJGL and Java
-
-[Portfolio](https://simonzanta.github.io/personalPortfolio/)
