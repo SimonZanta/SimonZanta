@@ -1,7 +1,5 @@
 # Šimon Žanta
 
-Software developer. I build things end to end: Android apps, real-time 3D in the browser, local LLM tooling and a Linux desktop I actually enjoy using.
-
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
