@@ -33,7 +33,7 @@ My daily Linux desktop as a one-script install for Ubuntu: Tokyo Night themed sw
 Real-time technical cuts through 3D models in the browser, drawn to the ISO ČSN 128-3 standard.
 Cuts are rendered with the stencil buffer, so the model geometry is never modified. Built as part of my bachelor's thesis on visualizing digital twins.
 
-<a href="https://github.com/SimonZanta/digital-twin-cutplane"><img src="https://raw.githubusercontent.com/SimonZanta/digital-twin-cutplane/readme-screenshots/docs/images/screenshots/full-vs-cut.gif" alt="Robotic arm shown whole and with a technical cut" width="640"></a>
+<a href="https://github.com/SimonZanta/digital-twin-cutplane"><img src="https://raw.githubusercontent.com/SimonZanta/digital-twin-cutplane/master/docs/images/screenshots/full-vs-cut.gif" alt="Robotic arm shown whole and with a technical cut" width="640"></a>
 
 `TypeScript` · `Three.js` · `WebGL` · `Angular`
 
